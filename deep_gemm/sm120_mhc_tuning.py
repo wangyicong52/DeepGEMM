@@ -7,7 +7,8 @@ HC_MULT = 4
 FUSED_TOKENS = 32
 FUSED_CONFIG = (6, 4, 128)  # tile_n, split_k, threads
 TILED_POST_TOKENS = 40
-PRENORM_SPLITS = 32
+TILED_POST_TOKEN_COUNTS = (32, 40)
+PRENORM_SPLITS = 64
 
 
 def supports(hidden_size: int, hc_mult: int) -> bool:
